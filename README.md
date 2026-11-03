@@ -24,7 +24,7 @@ My main goals are to:
 
 ---
 
-## 🛠️ Language & Tools
+##🛠️ Language & Tools
 
 * **Language:** C++
 * **Practice Platform:** LeetCode
