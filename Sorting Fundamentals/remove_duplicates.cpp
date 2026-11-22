@@ -1,21 +1,42 @@
 #include <iostream>
+#include <vector>
 #include <algorithm>
 using namespace std;
 
-int main() {
-    int arr[] = {1, 2, 2, 3, 3, 4};
-    int size = 6;
+void removeDuplicates(vector<int> &arr) {
+    sort(arr.begin(), arr.end());
 
-    sort(arr, arr + size);
+    vector<int> result;
 
-    cout << "After removing duplicates: ";
-
-    for (int i = 0; i < size; i++) {
+    for (int i = 0; i < arr.size(); i++) {
         if (i == 0 || arr[i] != arr[i - 1]) {
-            cout << arr[i] << " ";
+            result.push_back(arr[i]);
         }
     }
 
+    arr = result;
+}
+
+int main() {
+    vector<int> arr = {1, 2, 2, 3, 3, 4};
+
+    cout << "Original array: ";
+
+    for (int i = 0; i < arr.size(); i++) {
+        cout << arr[i] << " ";
+    }
+
     cout << endl;
+
+    removeDuplicates(arr);
+
+    cout << "After removing duplicates: ";
+
+    for (int i = 0; i < arr.size(); i++) {
+        cout << arr[i] << " ";
+    }
+
+    cout << endl;
+
     return 0;
 }
