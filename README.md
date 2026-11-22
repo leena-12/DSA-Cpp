@@ -153,7 +153,7 @@ The repository will gradually cover:
 
 ---
 
-# 📁 Repository Structure
+#📁 Repository Structure
 
 ```text
 DSA-Cpp/
